@@ -1,0 +1,7 @@
+{
+  "name": "AutoCare Premium",
+  "description": "Luxury multi-brand car service platform with online booking and 24/7 assistance.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
